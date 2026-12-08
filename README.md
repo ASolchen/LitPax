@@ -14,4 +14,6 @@ There's a lot of work to do yet. I feel the basic stucture is working well. Pull
 I added a short video about this project:
 [Youtube Link](https://www.youtube.com/watch?v=22jKPR5ky4w)
 
-Thanks!
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
